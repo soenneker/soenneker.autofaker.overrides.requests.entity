@@ -47,6 +47,6 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.Requests.Entity" Version="11.0.324" />
-        <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1022" />
+        <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1023" />
     </ItemGroup>
 </Project>
